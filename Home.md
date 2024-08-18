@@ -2,7 +2,7 @@ Welcome to the public-mmt wiki!
 
 # Install
 
-tbd
+Download [latest release]().
 
 # Build
 

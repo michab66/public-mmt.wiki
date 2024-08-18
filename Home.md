@@ -10,5 +10,5 @@ tbd
 
 * Git
 * JDK 21
-* Install Maven 3.9.9
-* Install Wix toolset
+* Maven 3.9.9
+* Wix toolset -- Required for Windows Installer

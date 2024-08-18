@@ -10,7 +10,7 @@ Download [latest release](https://github.com/michab66/public-mmt/releases).
 
 * Git
 * JDK 21
-* Maven 3.9.9
+* [Maven 3.9.9](https://maven.apache.org/download.cgi)
 * Wix toolset -- Required for Windows Installer
 
 ## Configuration

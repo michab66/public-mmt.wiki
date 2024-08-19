@@ -31,15 +31,15 @@ Generate a personal access token (PAT)
 
 * In the combo box select 'Generate new token (classic)'.
 
-* In the following page
+* In the following page add a note, configure the token expiration.
 
-Add a note, configure the token expiration.
-Select the scope read:packages.
-Finally press the 'Generate token' button at the bottom of the page.
-In the following page the new token is shown. Note: The token is shown only one time! Copy the token.
+* Select the scope read:packages.
 
+* Finally press the 'Generate token' button at the bottom of the page.
 
-Extend the Maven config at HOME/.m2/settings.xml by adding the deinition below.  Cpmfigure your Github-account-name and the pat from above.
+* In the following page the new token is shown. Note: The token is shown only one time! Copy the token.
+
+* Extend the Maven config at HOME/.m2/settings.xml by adding the definition below.  Configure your Github-account-name and the pat from above.
 
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0

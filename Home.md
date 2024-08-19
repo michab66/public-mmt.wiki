@@ -4,5 +4,4 @@ Welcome to the public-mmt wiki!
 
 Download [latest release](https://github.com/michab66/public-mmt/releases).
 
-# Build
 

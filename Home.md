@@ -15,6 +15,32 @@ Download [latest release](https://github.com/michab66/public-mmt/releases).
 
 ## Configuration
 
+### Maven
+
+Generate a personal access token (PAT)
+A PAT needs to be generated, the account name is also shown in this process.
+
+The PAT can be generated in the following steps:
+
+On the main GitHub page, select your avatar (the icon representing your identity) at top right of the page.
+
+Select 'Settings' (near the bottom of the long list). This opens your personal account page that also shows your account name in the headline.
+
+Select 'Developer Settings' (again near the bottom).
+
+In the next page select 'Personal access tokens' -> 'Tokens (classic)'
+A page shows, offering a combo box 'Generate new token' in the top line.
+
+In the combo box select 'Generate new token (classic)'.
+
+In the following page
+
+Add a note, configure the token expiration.
+Select the scope read:packages.
+Finally press the 'Generate token' button at the bottom of the page.
+In the following page the new token is shown. Note: The token is shown only one time! Copy the token.
+
+
 Extend the Maven config at HOME/.m2/settings.xml by adding
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0

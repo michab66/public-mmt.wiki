@@ -1,1 +1,57 @@
-tbd
+## Preconditions
+
+* [Git](https://git-scm.com/downloads)
+* [Coretto JDK 21](https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/downloads-list.html)
+* [Maven 3.9.9](https://maven.apache.org/download.cgi)
+* Wix toolset -- Required for Windows Installer
+
+## Configuration
+
+### Maven
+
+Generate a personal access token (PAT)
+
+* On the main GitHub page, select your avatar (the icon representing your identity) at top right of the page.
+
+* Select 'Settings' (near the bottom of the long list). This opens your personal account page that also shows your account name in the headline.
+
+* Select 'Developer Settings' (again near the bottom).
+
+* In the next page select 'Personal access tokens' -> 'Tokens (classic)'
+
+* A page shows, offering a combo box 'Generate new token' in the top line.
+
+* In the combo box select 'Generate new token (classic)'.
+
+* In the following page add a note, configure the token expiration.
+
+* Select the scope read:packages.
+
+* Finally press the 'Generate token' button at the bottom of the page.
+
+* In the following page the new token is shown. Note: The token is shown only one time! Copy the token.
+
+* Extend the Maven config at HOME/.m2/settings.xml by adding the definition below.  Configure your Github-account-name and the pat from above.
+
+```
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                          https://maven.apache.org/xsd/settings-1.0.0.xsd">
+  <localRepository />
+  <interactiveMode />
+  <offline />
+  <pluginGroups />
+
+  <servers>
+    <server>
+      <id>github</id>
+      <username>peteparker</username>
+      <password>ghp_5yp313IJjYB5AqLinvaLidhveYCyeYg313yoI</password>
+    </server>
+  </servers>
+
+  <mirrors />
+  <proxies />
+  <profiles />
+  <activeProfiles />
+</settings>
+```

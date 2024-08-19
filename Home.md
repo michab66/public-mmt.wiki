@@ -18,15 +18,12 @@ Download [latest release](https://github.com/michab66/public-mmt/releases).
 ### Maven
 
 Generate a personal access token (PAT)
-A PAT needs to be generated, the account name is also shown in this process.
 
-The PAT can be generated in the following steps:
+* On the main GitHub page, select your avatar (the icon representing your identity) at top right of the page.
 
-On the main GitHub page, select your avatar (the icon representing your identity) at top right of the page.
+* Select 'Settings' (near the bottom of the long list). This opens your personal account page that also shows your account name in the headline.
 
-Select 'Settings' (near the bottom of the long list). This opens your personal account page that also shows your account name in the headline.
-
-Select 'Developer Settings' (again near the bottom).
+* Select 'Developer Settings' (again near the bottom).
 
 In the next page select 'Personal access tokens' -> 'Tokens (classic)'
 A page shows, offering a combo box 'Generate new token' in the top line.

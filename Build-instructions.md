@@ -4,6 +4,8 @@ This page is for developers.
 
 ## Preconditions
 
+A valid GitHub account is required.  Create one and log in.
+
 Building MMT requires the following applications to be installed on the build system:
 
 * [Git](https://git-scm.com/downloads)

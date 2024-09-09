@@ -1,4 +1,6 @@
-Welcome to the public-mmt wiki!
+Welcome!
+
+If you want to install MMT and use it then this is the right page.  If you are a developer and want to extend MMT the continue [here](xx).
 
 # Install
 

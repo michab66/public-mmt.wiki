@@ -4,7 +4,7 @@ Welcome to the public-mmt wiki!
 
 Download [latest release](https://github.com/michab66/public-mmt/releases).  Click on **Assets**.
 
-* For **Windows** downlosd the file with the '.msi' suffix.
+* For **Windows** download the file with the '.msi' suffix.
 * For **Mac** download the file with the 'dmg' suffix.
 
 # Calibrate

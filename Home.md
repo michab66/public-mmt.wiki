@@ -11,6 +11,6 @@ On both platforms install MMT by double-clicking the downloaded package.
 
 # Calibrate
 
-MMT can be started 
+MMT can be started on different screens.  The screen is selected by the position of the mouse on startup.  The easiest possibility to start on a certain screen is to place the MMT-icon on the target screen's desktop.
 
 

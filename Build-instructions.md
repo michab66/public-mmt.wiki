@@ -4,7 +4,7 @@ This page is for developers.
 
 ## Preconditions
 
-Building MMT requires the following applications to be installed:
+Building MMT requires the following applications to be installed on the build system:
 
 * [Git](https://git-scm.com/downloads)
 * [Coretto JDK 21](https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/downloads-list.html)

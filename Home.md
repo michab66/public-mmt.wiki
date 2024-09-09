@@ -1,6 +1,6 @@
 Welcome!
 
-If you want to install MMT and use it then this is the right page.  If you are a developer and want to extend MMT the continue [here](xx).
+If you want to install and use MMT then this is the right page.  If you are a developer and want to extend MMT then continue [here](xx).
 
 # Install
 
